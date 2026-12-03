@@ -7,7 +7,7 @@ source.dir = .
 source.include_exts = py,kv
 
 version = 1.0.0
-requirements = python3,kivy,kivymd
+requirements = python3,kivy,kivymd,hostpython3==3.10.12
 
 orientation = portrait
 fullscreen = 0
